@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "staff": [
+    {
+      "id": "2e9fe863-eb1f-4577-92e1-a21a2b1f1f87",
+      "email": "propietario@barberpro.local",
+      "full_name": "Propietario",
+      "role": "admin",
+      "active": true,
+      "password_salt": "c0ae6a40f067f411e1a0fd64c579abb3",
+      "password_hash": "77326b333738ba257a39490e92f96d9ce1c72c7ad4e9aab1ed2817b9200230a5"
+    },
+    {
+      "id": "3f9124e8-bee1-4795-959e-27b13b54fdee",
+      "email": "ivan@barberpro.local",
+      "full_name": "Iván Aguilar",
+      "role": "barber",
+      "active": true,
+      "password_salt": "a3c781c235d75d6f03b6826fac7d3a46",
+      "password_hash": "67779162feeaacd7b5c5d665873ec3f5b74735d451bdef47bcbe6a5d2ef2fcc7"
+    },
+    {
+      "id": "b21795e7-3970-4e9b-97bf-09407577711f",
+      "email": "johan@barberpro.local",
+      "full_name": "Johan Stiben",
+      "role": "barber",
+      "active": true,
+      "password_salt": "1c65df48ba041e9bdad68b3ae421d30a",
+      "password_hash": "edfba6f298b50349cf10c1972b71dfc85354dc90a32ccec78d673e976e7f59cc"
+    },
+    {
+      "id": "60265eed-7acb-438b-8b5d-525de955598e",
+      "email": "daniel@barberpro.local",
+      "full_name": "Daniel Moreno",
+      "role": "barber",
+      "active": true,
+      "password_salt": "30919d42a8631ce75e1a1593bcfc3c8f",
+      "password_hash": "8ef0b4a86604a9f0fc1557b25ae5cc47704a742246af9a84518c381b82df8771"
+    },
+    {
+      "id": "95ec75e1-d5f8-495c-af9c-e35862babe74",
+      "email": "camilo@barberpro.local",
+      "full_name": "Camilo Díaz",
+      "role": "barber",
+      "active": true,
+      "password_salt": "f0844246e0497642d8790c57c13fc2f4",
+      "password_hash": "655d5d149b3f0ed21bfb09ce2a098219284cfabf2baa7af08d59e35fa6bc8ffa"
+    }
+  ],
+  "barbers": [
+    {
+      "id": "3f9124e8-bee1-4795-959e-27b13b54fdee",
+      "display_name": "Iván Aguilar",
+      "specialty": "Barbería profesional",
+      "bio": "",
+      "photo_url": "",
+      "active": true
+    },
+    {
+      "id": "b21795e7-3970-4e9b-97bf-09407577711f",
+      "display_name": "Johan Stiben",
+      "specialty": "Barbería profesional",
+      "bio": "",
+      "photo_url": "",
+      "active": true
+    },
+    {
+      "id": "60265eed-7acb-438b-8b5d-525de955598e",
+      "display_name": "Daniel Moreno",
+      "specialty": "Barbería profesional",
+      "bio": "",
+      "photo_url": "",
+      "active": true
+    },
+    {
+      "id": "95ec75e1-d5f8-495c-af9c-e35862babe74",
+      "display_name": "Camilo Díaz",
+      "specialty": "Barbería profesional",
+      "bio": "",
+      "photo_url": "",
+      "active": true
+    }
+  ],
+  "services": [
+    {
+      "id": "1d477e9a-1aaf-4462-95b7-322ce942a3bf",
+      "name": "Peinada",
+      "category": "Peinados",
+      "description": "",
+      "duration_min": 5,
+      "price_cop": 5000,
+      "active": true
+    },
+    {
+      "id": "2c35ef88-6dab-4345-9eb8-55eed37689c1",
+      "name": "Peinada VIP",
+      "category": "Peinados",
+      "description": "",
+      "duration_min": 15,
+      "price_cop": 8000,
+      "active": true
+    },
+    {
+      "id": "688a61f9-d5da-4475-899c-8ba52e5d8c16",
+      "name": "Cejas",
+      "category": "Cejas",
+      "description": "Perfilación de cejas con pigmentación ligera.",
+      "duration_min": 5,
+      "price_cop": 3000,
+      "active": true
+    },
+    {
+      "id": "b0f4e397-a405-4aa9-bec9-a0ac772227ed",
+      "name": "Depilación oídos",
+      "category": "Depilación facial",
+      "description": "Depilación con cera.",
+      "duration_min": 10,
+      "price_cop": 6000,
+      "active": true
+    },
+    {
+      "id": "994b5aa8-7700-463a-a677-25388ce4385c",
+      "name": "Depilación cejas",
+      "category": "Depilación facial",
+      "description": "Mapeo de cejas y depilación con cera.",
+      "duration_min": 30,
+      "price_cop": 8000,
+      "active": true
+    },
+    {
+      "id": "0747d54b-de28-4246-b056-1e18a4086bed",
+      "name": "Depilación combo",
+      "category": "Depilación facial",
+      "description": "Depilación de cejas y bigote.",
+      "duration_min": 30,
+      "price_cop": 15000,
+      "active": true
+    },
+    {
+      "id": "668dd14b-b038-4149-b60d-13e52c465c78",
+      "name": "Depilación fosas nasales",
+      "category": "Depilación facial",
+      "description": "Depilación con cera.",
+      "duration_min": 10,
+      "price_cop": 6000,
+      "active": true
+    },
+    {
+      "id": "c1fbbbd9-bcac-4017-b24a-c377eb7d542e",
+      "name": "Combo barbados",
+      "category": "Cortes",
+      "description": "",
+      "duration_min": 60,
+      "price_cop": 28000,
+      "active": true
+    },
+    {
+      "id": "9e88084d-8c8b-4050-b5a8-c346e65d0ee8",
+      "name": "Líneas freestyle",
+      "category": "Cortes",
+      "description": "Diseños de líneas para el corte. Precio según complejidad.",
+      "duration_min": 10,
+      "price_cop": 1000,
+      "price_max_cop": 15000,
+      "active": true
+    },
+    {
+      "id": "39170e15-acd7-4d52-958e-81955e838a45",
+      "name": "Corte de dama",
+      "category": "Cortes",
+      "description": "",
+      "duration_min": 60,
+      "price_cop": 20000,
+      "active": true
+    },
+    {
+      "id": "d9f50b08-b4b2-4145-a017-47af31e5ea78",
+      "name": "Combo plus",
+      "category": "Cortes",
+      "description": "",
+      "duration_min": 60,
+      "price_cop": 30000,
+      "active": true
+    },
+    {
+      "id": "baad9107-d5c6-482c-b42d-636eef9069d4",
+      "name": "Corte combo",
+      "category": "Cortes",
+      "description": "",
+      "duration_min": 60,
+      "price_cop": 25000,
+      "active": true
+    },
+    {
+      "id": "b188b41f-4ca9-42ed-98cb-b3ee7c7d81fc",
+      "name": "Corte básico",
+      "category": "Cortes",
+      "description": "",
+      "duration_min": 60,
+      "price_cop": 20000,
+      "active": true
+    },
+    {
+      "id": "c7270492-e50e-41fa-8278-81f051a9392c",
+      "name": "Corte y barba",
+      "category": "Cortes",
+      "description": "",
+      "duration_min": 60,
+      "price_cop": 28000,
+      "active": true
+    },
+    {
+      "id": "66f18081-2f7c-476a-ad5e-2dc23bf5eb55",
+      "name": "Mascarillas negra",
+      "category": "Limpieza facial",
+      "description": "",
+      "duration_min": 20,
+      "price_cop": 15000,
+      "active": true
+    },
+    {
+      "id": "047186ea-2b2f-4956-8340-3a07c389870d",
+      "name": "Mascarillas VIP",
+      "category": "Limpieza facial",
+      "description": "",
+      "duration_min": 60,
+      "price_cop": 50000,
+      "active": true
+    }
+  ],
+  "work_days": [],
+  "blocked_hours": [],
+  "bookings": [],
+  "barber_invites": []
+}
